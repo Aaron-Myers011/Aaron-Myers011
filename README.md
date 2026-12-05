@@ -8,6 +8,9 @@
  
 - <b>Raspberry Pi: Pi-hole Installation</b>
   - [Pi-hole: Installation and Configuration](https://github.com/Aaron-Myers011/Pi-Hole)
+ 
+  - - <b>QNAP NAS: Jellyfin Media Server</b>
+  - [Jellyfin: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/jellyfin-qnap)
 
 <h2>🤳Connect with me:</h2>
 
