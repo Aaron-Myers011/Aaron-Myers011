@@ -5,8 +5,7 @@
 - <b>osTicket (Help Desk Ticketing System)</b>
   - [osTicket: Prerequisites and Installation](https://github.com/Aaron-Myers011/osticket-prereq)
   - [osTicket: Post-Installation Configuration](https://github.com/Aaron-Myers011/post-install-config)
-  - [osTicket: Ticket Lifecycle, Intake Through Resolution](https://github.com/Aaron-Myers011/ticket-lifecycle)
-
+ 
 - <b>Raspberry Pi: Pi-hole Installation</b>
   - [Pi-hole: Installation and Configuration](https://github.com/Aaron-Myers011/Pi-Hole)
 
