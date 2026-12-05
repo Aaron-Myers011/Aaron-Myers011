@@ -1,4 +1,4 @@
-<h1>Hi, I'm Aaron, an <a href="https://linkedin.com/in/aaron-myers011">IT Professional
+<h1>Hi, I'm Aaron, an <a href="https://linkedin.com/in/aaron-myers011">IT Professional</a></h1>
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
@@ -12,6 +12,4 @@
 
 <h2>🤳Connect with me:</h2>
 
-[<img align="left" alt="Aaron Myers on LinkedIn" | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />]
-: https://linkedin.com/in/aaron-myers011
-
+<a href="https://linkedin.com/in/aaron-myers011"><img alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" /></a>
