@@ -7,10 +7,6 @@
   - [osTicket: Post-Installation Configuration](https://github.com/Aaron-Myers011/post-install-config)
   - [osTicket: Ticket Lifecycle, Intake Through Resolution](https://github.com/Aaron-Myers011/ticket-lifecycle)
 
-- <b>Microsoft Azure</b>
-  - [On-Premises Active Directory Deployed in the Cloud](https://github.com/Aaron-Myers011/configure-ad)
-  - [Network Security Groups and Inspecting Traffic Between Azure VMs](https://github.com/Aaron-Myers011/azure-network-protocols)
-
 - <b>Raspberry Pi: Pi-hole Installation</b>
   - [Pi-hole: Installation and Configuration](https://github.com/Aaron-Myers011/Pi-Hole)
 
