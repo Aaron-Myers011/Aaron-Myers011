@@ -5,10 +5,14 @@
 - <b>osTicket (Help Desk Ticketing System)</b>
   - [osTicket: Prerequisites and Installation](https://github.com/Aaron-Myers011/osticket-prereq)
   - [osTicket: Post-Installation Configuration](https://github.com/Aaron-Myers011/post-install-config)
- 
-- <b>Raspberry Pi: Pi Hole Installation</b>
-  - [Pi Hole: Installation and Configure](https://github.com/Aaron-Myers011/Pi-Hole)
+  - [osTicket: Ticket Lifecycle, Intake Through Resolution](https://github.com/Aaron-Myers011/ticket-lifecycle)
 
+- <b>Microsoft Azure</b>
+  - [On-Premises Active Directory Deployed in the Cloud](https://github.com/Aaron-Myers011/configure-ad)
+  - [Network Security Groups and Inspecting Traffic Between Azure VMs](https://github.com/Aaron-Myers011/azure-network-protocols)
+
+- <b>Raspberry Pi: Pi-hole Installation</b>
+  - [Pi-hole: Installation and Configuration](https://github.com/Aaron-Myers011/Pi-Hole)
 
 <h2>🤳Connect with me:</h2>
 
