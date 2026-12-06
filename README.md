@@ -21,7 +21,7 @@
 - <b>Raspberry Pi: Automatic Backups to a NAS</b>
   - [Raspberry Pi: Automatic Backups to a NAS](https://github.com/Aaron-Myers011/pi-backup-to-nas)
 
- - <b>QNAP NAS: Homepage Dashboard</b>
+- <b>QNAP NAS: Homepage Dashboard</b>
   - [Homepage: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/HomePage)
 
 <h2>🤳Connect with me:</h2>
