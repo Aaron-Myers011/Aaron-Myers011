@@ -9,23 +9,16 @@
 - <b>Raspberry Pi: Pi-hole Installation</b>
   - [Pi-hole: Installation and Configuration](https://github.com/Aaron-Myers011/Pi-Hole)
 
-- <b>QNAP NAS: Jellyfin Media Server</b>
-  - [Jellyfin: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/jellyfin-qnap)
- 
-- <b>QNAP NAS: Backup Pi-hole</b>
-  - [Backup Pi-hole: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/pihole-backup-qnap)
-
-- <b>QNAP NAS: Uptime Kuma</b>
-  - [Uptime Kuma: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/uptime-kuma-qnap)
-
 - <b>Raspberry Pi: Automatic Backups to a NAS</b>
   - [Raspberry Pi: Automatic Backups to a NAS](https://github.com/Aaron-Myers011/pi-backup-to-nas)
 
-- <b>QNAP NAS: Homepage Dashboard</b>
+- <b>QNAP NAS: Jellyfin Media Server</b>
+  - [Jellyfin: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/jellyfin-qnap)
+  - [Backup Pi-hole: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/pihole-backup-qnap)
+  - [Uptime Kuma: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/uptime-kuma-qnap)
   - [Homepage: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/HomePage)
-
-- <b>QNAP NAS: What's Up Docker</b>
   - [What's Up Docker: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/wud-qnap)
+ 
 
 <h2>🤳Connect with me:</h2>
 
