@@ -12,7 +12,7 @@
 - <b>Raspberry Pi: Automatic Backups to a NAS</b>
   - [Raspberry Pi: Automatic Backups to a NAS](https://github.com/Aaron-Myers011/pi-backup-to-nas)
 
-- <b>QNAP NAS: Jellyfin Media Server</b>
+- <b>QNAP NAS: HomeBrew</b>
   - [Jellyfin: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/jellyfin-qnap)
   - [Backup Pi-hole: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/pihole-backup-qnap)
   - [Uptime Kuma: Installation and Configuration on a QNAP NAS](https://github.com/Aaron-Myers011/uptime-kuma-qnap)
